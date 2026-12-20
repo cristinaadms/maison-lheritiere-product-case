@@ -1,0 +1,30 @@
+ID,Tipo,Épico,Título,User story,Persona,Prioridade (MoSCoW),Estimativa (pts),Horizonte,OKR,Status
+E1,Épico,,Design system Atelier,,,Must,,Now,O2,Em andamento
+US-101,História,E1,Componentes base do Atelier,Como designer quero 24 componentes base com a nova identidade para montar as páginas do lançamento com consistência,Time interno,Must,13,Now,O2,Em andamento
+US-102,História,E1,Tokens de cor e tipografia acessíveis,Como cliente com baixa visão quero contraste adequado para ler preços e botões sem esforço,Martine,Must,5,Now,O2,Pronto
+E2,Épico,,Página de produto mobile,,,Must,,Now,O2,A fazer
+US-201,História,E2,PDP com carregamento rápido,Como cliente no celular quero que a página do produto carregue em menos de 2.5 s para não desistir antes de ver a peça,Inès,Must,8,Now,O2,A fazer
+US-202,História,E2,Galeria de fotos com zoom,Como cliente quero ampliar as fotos para ver a textura da seda e do couro,Inès,Must,3,Now,O2,A fazer
+US-203,História,E2,Prazo de entrega no PDP,Como presenteadora quero ver até quando o pedido chega para saber se recebo a tempo,Sophie,Should,3,Now,O2,A fazer
+E3,Épico,,Checkout em 3 etapas,,,Must,,Now,O2,A fazer
+US-301,História,E3,Comprar sem criar conta,Como presenteadora com pouco tempo quero finalizar a compra sem criar conta para comprar um presente em poucos minutos,Sophie,Must,5,Now,O2,Pronto para dev
+US-302,História,E3,Pagamento com carteiras digitais,Como cliente no celular quero pagar com Apple Pay ou Google Pay para não digitar o cartão,Inès,Must,5,Now,O2,A fazer
+US-303,História,E3,Preenchimento automático de endereço,Como cliente quero que meu endereço seja sugerido enquanto digito para errar menos,Sophie,Should,3,Now,O2,A fazer
+E4,Épico,,Migração e reconhecimento das fiéis,,,Must,,Now,O1,A fazer
+US-401,História,E4,Migração automática de contas,Como cliente antiga quero que minha conta exista no novo site sem eu fazer nada,Martine,Must,8,Now,O1,A fazer
+US-402,História,E4,Login com histórico preservado,Como cliente fiel quero entrar com meu login de sempre e ver minhas compras anteriores para me sentir reconhecida,Martine,Must,8,Now,O1,Pronto para dev
+US-403,História,E4,Mensagem de boas-vindas da CEO,Como cliente fiel quero entender o que mudou na marca no meu primeiro acesso,Martine,Should,2,Now,O1,A fazer
+E5,Épico,,Personalização,,,Must,,Next,O3,Backlog
+US-501,História,E5,Monograma em peças de couro,Como cliente que quer uma peça única quero adicionar minhas iniciais e ver como vai ficar,Inès,Must,13,Next,O3,Refinamento
+US-502,História,E5,Bordado de iniciais em carrés,Como cliente quero bordar iniciais em um carré para presentear alguém especial,Sophie,Should,8,Next,O3,Backlog
+US-503,História,E5,Limite diário de personalização,Como gerente do ateliê quero que o sistema respeite a capacidade diária para cumprir os prazos prometidos,Time interno,Must,5,Next,O3,Backlog
+E6,Épico,,Experiência de presente,,,Should,,Next,O1,Backlog
+US-601,História,E6,Mensagem manuscrita de presente,Como presenteadora quero adicionar uma mensagem escrita à mão pelo ateliê,Sophie,Should,3,Next,O1,Backlog
+US-602,História,E6,Pedido sem preço na nota,Como presenteadora quero que a nota enviada não mostre o preço,Sophie,Must,2,Next,O1,Backlog
+E7,Épico,,Ma Malle - baú digital,,,Should,,Later,O1;O3,Backlog
+US-701,História,E7,Peças compradas aparecem no baú,Como cliente quero ver automaticamente no Ma Malle as peças que comprei na loja e online,Martine,Must,8,Later,O1,Backlog
+US-702,História,E7,Registrar peça antiga,Como dona de uma peça herdada quero registrá-la no meu baú digital para guardar sua história e ter acesso a reparos,Inès,Should,8,Later,O3,Backlog
+US-703,História,E7,Perfil da cliente no tablet da loja,Como vendedora quero ver o histórico da cliente para atendê-la de forma pessoal,Claire,Should,13,Later,O1,Backlog
+E8,Épico,,Héritage - reparo e recompra,,,Could,,Later,O3,Backlog
+US-801,História,E8,Agendar reparo online,Como cliente quero agendar o reparo da minha peça pelo site para não precisar ligar,Martine,Should,5,Later,O3,Backlog
+US-802,História,E8,Solicitar avaliação de recompra,Como cliente quero saber quanto de crédito recebo pela minha peça antes de levá-la à loja,Inès,Could,8,Later,O3,Backlog
