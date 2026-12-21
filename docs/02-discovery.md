@@ -24,66 +24,29 @@ Antes de propor soluções, o time definiu o que precisava descobrir:
 
 ## Principais achados
 
-### Insight 1: a “herança” atrai quando é pessoal, não institucional
-
-> *“Eu tenho um carré da minha avó que eu amo. Mas quando entro no site, parece um museu, não parece algo que eu usaria.”* (Inès, 29)
-
-**7 de 8** não-clientes tinham uma história afetiva com um acessório herdado. Nenhuma se conectava com a história *da marca*. **A herança que importa é a da cliente.**
-
-### Insight 2: o checkout mobile é o maior vazamento do funil
-
-- **5 de 6** participantes tiveram dificuldade no checkout atual; **2 desistiram** na etapa de cadastro obrigatório.
-- No analytics, **61%** das sessões mobile que chegam ao carrinho não chegam ao pagamento.
-- Tempo médio de carregamento da página de produto no mobile: **5,8 s**.
-
-### Insight 3: as fiéis temem mudança no produto, não no logo
-
-> *“Podem mudar a vitrine. Só não quero que a seda fique mais fina.”* (Martine, 58)
-
-Na pesquisa, **72%** das clientes 45+ disseram que aceitam bem uma nova identidade **se a qualidade e o atendimento forem mantidos**. O que mais preocupa: perder o reconhecimento como cliente antiga (citado por **64%**).
-
-### Insight 4: personalização é o gatilho número 1 para presentear
-
-- **58%** das respondentes de 25 a 40 anos pagariam mais por uma peça com iniciais ou bordado.
-- Presentes representam **35%** dos pedidos online no 4º trimestre.
-
-### Insight 5: as lojas não enxergam a cliente digital
-
-As vendedoras não têm acesso ao histórico de compras online. A cliente que compra no site e vai à loja é tratada como desconhecida. Reparos são registrados em papel.
-
-### Insight 6: circularidade é valor, não nicho
-
-**46%** das respondentes de 25 a 40 anos já compraram acessórios de segunda mão. **39%** venderiam uma peça de volta à marca em troca de crédito.
+| # | Achado | Evidência |
+|---|---|---|
+| 1 | **A herança que atrai é a da cliente, não a da marca** | 7 de 8 não-clientes têm um acessório herdado com valor afetivo |
+| 2 | **O checkout no celular é onde mais se perdem vendas** | 61% abandonam entre o carrinho e o pagamento |
+| 3 | **As fiéis aceitam o novo visual, desde que a qualidade continue** | 72% aceitam a nova identidade; 64% temem não ser reconhecidas |
+| 4 | **Personalização é o que mais motiva presentes** | 58% pagariam mais por iniciais ou bordado |
+| 5 | **A loja não vê o que a cliente compra online** | Sem histórico online na loja; reparos anotados em papel |
+| 6 | **Comprar e revender peças usadas já é comum** | 46% já compraram de segunda mão; 39% revenderiam à marca |
 
 ## Personas
 
-### 👩🏻‍💻 Inès, “A herdeira que reinventa”: persona primária
-- **29 anos**, Paris, designer de UX, compra **95% pelo celular**
-- Herdou um carré da avó e o usa como faixa de cabelo
-- Valoriza durabilidade, personalização e marcas com propósito
-- **Frustrações:** sites lentos, cadastro obrigatório, sensação de que “essa marca não é para mim”
-- **JTBD:** *Quando quero um acessório especial, quero algo que conte uma história minha, para não parecer igual a todo mundo.*
-
-### 👩🏼‍🦳 Martine, “A guardiã da casa”: persona a proteger
-- **58 anos**, Lyon, cliente há 22 anos, compra **80% em loja**
-- Conhece as vendedoras pelo nome e tem 14 peças da marca
-- **Frustrações:** medo de que a marca “vire moda passageira”; acha difícil comprar online
-- **JTBD:** *Quando volto à minha marca de confiança, quero ser reconhecida e encontrar a qualidade de sempre, para continuar me sentindo em casa.*
-
-### 🎁 Sophie, “A presenteadora”: persona secundária
-- **36 anos**, Bordeaux, gerente de marketing, compra presentes 4 a 6 vezes por ano
-- **Frustrações:** pouco tempo, dúvida sobre prazos de entrega, embalagem sem personalização
-- **JTBD:** *Quando preciso de um presente marcante com pouco tempo, quero escolher, personalizar e enviar em minutos, para impressionar sem estresse.*
-
-### 🛍️ Claire, “A vendedora”: persona interna
-- **44 anos**, gerente da loja Lyon Bellecour há 11 anos
-- **JTBD:** *Quando uma cliente entra na loja, quero saber o histórico dela, para atender de forma pessoal.*
+| Persona | Tipo | Perfil | Principal frustração | O que ela quer |
+|---|---|---|---|---|
+| **Inès** · A herdeira que reinventa | Primária | 29 anos, Paris, designer de UX; compra 95% pelo celular; usa o carré da avó como faixa de cabelo | Site lento, cadastro obrigatório, sente que a marca “não é para ela” | Peças que contem a história dela |
+| **Martine** · A guardiã da casa | A proteger | 58 anos, Lyon; cliente há 22 anos; compra 80% na loja; tem 14 peças da marca | Medo de a marca virar moda passageira; dificuldade para comprar online | Ser reconhecida e manter a qualidade de sempre |
+| **Sophie** · A presenteadora | Secundária | 36 anos, Bordeaux, gerente de marketing; compra presentes de 4 a 6 vezes por ano | Pouco tempo e dúvida sobre o prazo de entrega | Um presente marcante, resolvido em minutos |
+| **Claire** · A vendedora | Interna | 44 anos, gerente da loja Lyon Bellecour há 11 anos | Não vê o histórico da cliente | Atender cada cliente de forma pessoal |
 
 ## Opportunity Solution Tree
 
 ```mermaid
 flowchart TD
-    O["🎯 Resultado: aumentar clientes engajadas<br/>sem perder a base fiel"]
+    O[" Resultado: aumentar clientes engajadas<br/>sem perder a base fiel"]
     O --> OP1["Oportunidade<br/>A jornada mobile é lenta e burocrática"]
     O --> OP2["Oportunidade<br/>A marca não parece 'para mim' (25–40)"]
     O --> OP3["Oportunidade<br/>Fiéis temem não ser reconhecidas"]
@@ -99,9 +62,9 @@ flowchart TD
     OP4 --> S8["Ma Malle<br/>baú digital de peças"]
     OP4 --> S9["Perfil da cliente<br/>no tablet da loja"]
 
-    S1 --> E1["🧪 Teste A/B<br/>compra sem cadastro"]
-    S3 --> E2["🧪 Protótipo e pré-venda<br/>de monograma"]
-    S5 --> E3["🧪 Fake door<br/>'Revenda sua peça'"]
+    S1 --> E1[" Teste A/B<br/>compra sem cadastro"]
+    S3 --> E2[" Protótipo e pré-venda<br/>de monograma"]
+    S5 --> E3[" Fake door<br/>'Revenda sua peça'"]
 ```
 
 ## Hipóteses priorizadas para validação
