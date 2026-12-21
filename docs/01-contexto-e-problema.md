@@ -2,18 +2,6 @@
 
 [← Voltar ao README](../README.md)
 
-## A marca
-
-| | |
-|---|---|
-| **Nome** | Maison L'Héritière |
-| **Fundação** | 1962, Lyon (França), por Héloïse Marchand, filha de tecelões de seda |
-| **Liderança atual** | Camille Marchand, CEO, neta da fundadora (3ª geração) |
-| **Categorias** | Carrés e lenços de seda (34% da receita), bolsas de couro (31%), bijuterias em latão banhado (18%), cintos e luvas (17%) |
-| **Canais** | 14 lojas próprias (12 na França, 1 em Bruxelas, 1 em Genebra) e e-commerce (18% da receita) |
-| **Faixa de preço** | € 85 (bijuteria) a € 690 (bolsa) · ticket médio de € 162 |
-| **Diferenciais históricos** | Seda estampada em Lyon, couro trabalhado na França, garantia de reparo |
-
 ## O que está acontecendo
 
 A marca construiu uma base fiel e de alto valor, mas não renovou o público. Em 2025:
@@ -48,7 +36,14 @@ O rebranding tem data de lançamento público: **6 de abril de 2027**, junto com
 
 ## O problema de produto
 
-O rebranding de comunicação (logo, campanha, vitrines) é responsabilidade de Marketing. O **Projeto Transmission** nasceu para responder a uma pergunta diferente:
+O rebranding tem duas frentes:
+
+- **Comunicação** (novo logo, campanha e vitrines), conduzida pelo Marketing.
+- **Experiência digital** (site, compra pelo celular, personalização, conta da cliente e serviços de reparo), conduzida pelo **Projeto Transmission**.
+
+O nome do projeto vem da nova assinatura da marca, *« Ce qui se transmet »* (“O que se transmite”). Se o novo logo mostra a mudança, o Transmission precisa fazer a cliente *senti-la* ao usar o site e os serviços.
+
+O projeto nasceu para responder a uma pergunta:
 
 > **Como fazer a experiência digital *entregar* a promessa do novo posicionamento, e não só exibir o novo logo?**
 
