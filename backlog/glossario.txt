@@ -1,0 +1,182 @@
+GLOSSÁRIO DO BACKLOG
+Maison L'Héritière · Projeto Transmission
+==================================================
+
+Este arquivo explica os termos usados no backlog.csv e no documento
+docs/05-backlog.md.
+
+
+BACKLOG
+-------
+Lista de tudo o que o time pode construir no produto (funcionalidades,
+melhorias e correções), ordenada por prioridade. O que está no topo é
+feito primeiro. A lista muda sempre que surge uma informação nova.
+Quem cuida dela é o Product Owner (PO).
+
+
+ÉPICO
+-----
+Bloco grande de trabalho que agrupa várias histórias relacionadas.
+É grande demais para ser feito de uma vez.
+Exemplo: E5 · Personalização, que reúne o monograma em couro, o bordado
+em carrés e o limite diário do ateliê.
+
+
+USER STORY (HISTÓRIA DE USUÁRIO)
+--------------------------------
+Pedaço pequeno de valor, escrito do ponto de vista de quem usa o produto:
+
+    Como [quem], quero [o quê], para [por quê].
+
+Exemplo (US-301): "Como presenteadora com pouco tempo, quero finalizar
+a compra sem criar conta, para comprar um presente em poucos minutos."
+
+
+CRITÉRIOS DE ACEITE
+-------------------
+Condições que precisam ser verdadeiras para a história ser considerada
+pronta. No projeto, são escritos no formato Gherkin (Dado que / Quando / Então):
+
+    Dado que tenho produtos no carrinho,
+    quando escolho "Continuar sem conta",
+    então o pedido é criado.
+
+
+PERSONA
+-------
+Personagem fictícia que representa um grupo real de clientes, criada a
+partir das pesquisas. No projeto: Inès, Martine, Sophie e Claire.
+
+
+ESTIMATIVA (STORY POINTS)
+-------------------------
+Medida do esforço e da complexidade de uma história, combinada com o
+time. Não é medida em horas. Valores comuns: 1, 2, 3, 5, 8, 13.
+Exemplo: compra sem cadastro = 5 pontos; monograma = 13 pontos.
+
+
+PRIORIDADE MoSCoW
+-----------------
+Método para classificar a importância de cada item:
+  Must   = obrigatório, sem isso não lança
+  Should = importante, mas pode esperar um pouco
+  Could  = desejável, se houver tempo
+  Won't  = não será feito agora
+
+
+RICE
+----
+Método numérico de priorização:
+
+    (Alcance x Impacto x Confiança) / Esforço
+
+  Alcance (Reach)   = quantas pessoas são afetadas
+  Impacto (Impact)   = o quanto muda para cada pessoa
+  Confiança (Confidence) = o quanto temos certeza das estimativas
+  Esforço (Effort)   = quanto trabalho exige
+
+Quanto maior a nota, maior a prioridade.
+
+
+HORIZONTE (NOW / NEXT / LATER)
+------------------------------
+Formato de roadmap sem datas exatas:
+  Now   = o que está sendo feito agora
+  Next  = o que vem logo depois
+  Later = o que está mais para frente e ainda pode mudar
+
+
+OKR (OBJECTIVES AND KEY RESULTS)
+--------------------------------
+Metas do negócio. O objetivo é qualitativo e os key results são números
+que provam que ele foi atingido. No backlog.csv, a coluna OKR mostra qual
+objetivo cada item ajuda a atingir.
+  O1 = Renovar a base de clientes sem perder as fiéis
+  O2 = Fazer o mobile vender
+  O3 = Provar que herança vira negócio
+
+  KEY RESULT (KR)
+---------------
+O objetivo diz AONDE queremos chegar.
+O key result diz COMO saber se chegamos, usando um número.
+
+Cada key result tem um código. O primeiro número é o objetivo, o
+segundo é a ordem da meta. Exemplo: KR2.1 = objetivo 2, meta 1.
+
+
+OBJETIVO 1: Atrair clientes mais jovens sem perder as antigas
+  KR1.1 · Hoje, 9% das novas clientes têm de 25 a 40 anos. Meta: 20%.
+  KR1.2 · As clientes acima de 45 anos devem continuar comprando
+          com a mesma frequência de hoje.
+  KR1.3 · As clientes VIP devem continuar satisfeitas com a marca.
+
+OBJETIVO 2: Vender mais pelo celular
+  KR2.1 · Hoje, 9 em cada 1.000 visitas no celular viram compra.
+          Meta: 16 em cada 1.000.
+  KR2.2 · Hoje, a página do produto demora quase 6 segundos para
+          abrir no celular. Meta: no máximo 2,5 segundos.
+  KR2.3 · Hoje, 6 em cada 10 pessoas desistem entre o carrinho e o
+          pagamento. Meta: no máximo 4 em cada 10.
+
+OBJETIVO 3: Provar que os serviços novos dão resultado
+  KR3.1 · 8% dos pedidos online com iniciais ou bordado.
+  KR3.2 · 25.000 peças cadastradas no Ma Malle (o baú digital).
+  KR3.3 · 400 peças compradas de volta das clientes no programa
+          Héritage.
+
+
+STATUS
+------
+Mostra em que ponto cada item está.
+
+Ainda não começou:
+  Backlog          = está na lista, esperando a vez
+  A fazer          = foi priorizado e começa em breve
+  Refinamento      = o time está detalhando o item numa reunião semanal:
+                     tira dúvidas, escreve os critérios de aceite,
+                     divide itens grandes e estima o esforço
+  Pronto para dev  = está detalhado e pode começar a qualquer momento
+
+Já começou:
+  Em andamento     = alguém está trabalhando nele agora
+  Pronto           = foi concluído
+
+Caminho de um item:
+  Backlog -> A fazer -> Refinamento -> Pronto para dev
+  -> Em andamento -> Pronto
+
+
+DEFINITION OF READY (DoR)
+-------------------------
+O que precisa estar resolvido ANTES de começar uma tarefa.
+Exemplo: o time entendeu o pedido e o desenho da tela está aprovado.
+
+
+DEFINITION OF DONE (DoD)
+------------------------
+O que precisa estar feito para a tarefa ser considerada TERMINADA.
+Exemplo: foi testada e funciona.
+
+
+SPRINT
+------
+Período fixo de trabalho, normalmente de 1 a 4 semanas, em que o time
+escolhe algumas tarefas e as termina. Quando acaba, começa outra
+sprint com novas tarefas. Neste projeto, cada sprint dura 2 semanas.
+
+
+COMO TUDO SE CONECTA
+--------------------
+  OKR        = o que queremos alcançar
+                 Ex.: vender mais pelo celular
+   |
+Épico        = uma grande frente de trabalho para chegar lá
+                 Ex.: deixar a finalização da compra mais simples
+   |
+User story   = uma parte pequena dessa frente
+                 Ex.: comprar sem precisar criar conta
+   |
+Backlog      = a lista com todas as tarefas, em ordem de prioridade
+   |
+Sprint       = o período em que o time pega as primeiras tarefas da
+               lista e as termina
