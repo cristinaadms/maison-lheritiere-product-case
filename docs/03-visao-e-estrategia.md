@@ -6,7 +6,7 @@
 
 > **Ser o lugar onde cada mulher encontra, personaliza, guarda e passa adiante as peças que contam a sua história.**
 
-## Posicionamento (formato Geoffrey Moore)
+## Posicionamento (Formato Geoffrey Moore)
 
 > **Para** mulheres que valorizam peças duráveis e com significado,
 > **que** querem acessórios que reflitam quem elas são, e não só uma tendência,
@@ -32,12 +32,8 @@
 | **3. Ma Malle** | “Meu baú”: conta da cliente com todas as peças (loja e online), certificado digital e histórico de reparos | Reconhece as fiéis e conecta os canais | Martine, Claire |
 | **4. Héritage** | Programa de reparo agendado online e piloto de recompra certificada com crédito na loja | Materializa a promessa “feitas para serem herdadas” | Inès, Martine |
 
-## North Star Metric
-
-> ### ⭐ Clientes engajadas em 90 dias
-> Número de clientes únicas que, nos últimos 90 dias, **compraram, personalizaram, registraram uma peça no Ma Malle ou usaram o serviço Héritage.**
-
-**Por que essa métrica:** ela captura o valor do novo posicionamento (relação contínua com a peça, não só a compra) e é influenciada por todas as quatro apostas.
+## North Star Metric: Clientes engajadas em 90 dias
+Quantas clientes, nos últimos 3 meses, fizeram pelo menos uma destas ações: **compraram, personalizaram uma peça, registraram uma peça no Ma Malle ou usaram o serviço de reparo e recompra (Héritage).** Cada cliente conta uma vez só, mesmo que tenha feito várias ações. **Por que essa métrica:** o novo posicionamento é sobre a relação da cliente com as peças ao longo do tempo, e não só sobre o momento da compra. Além disso, as quatro apostas do projeto ajudam a fazer esse número crescer.
 
 **Baseline (T4 2026):** 41.800 clientes · **Meta (T4 2027):** 52.000 clientes (+24%)
 
